@@ -1,0 +1,15 @@
+# ここだけ書き換えれば、全ページの表記が変わります（アプリ名の変更・連絡先の決定時）。
+title: よんななな。アプリのご案内
+operator: よんななな。              # 運営者として表示する名前（本名・住所は載せない）
+studio_name: もこスタジオ           # アプリ名（変更したらここを書き換える）
+editor_name: もこエディタ           # アプリ名（変更したらここを書き換える）
+contact: "yonnanana@gmail.com"     # 問い合わせ先メールアドレス
+contact_url: ""                     # フォームの場合はURL。メールの場合は空のまま
+effective_date: 2026年12月6日       # 公開日。改定時は updated_date に記入
+updated_date: ""                    # 改定したときに記入
+
+markdown: kramdown
+kramdown:
+  input: GFM
+exclude:
+  - README.md
