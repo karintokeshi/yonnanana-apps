@@ -12,3 +12,9 @@ GitHub Pages で公開する、アプリ共通のプライバシーポリシー�
 
 ## 公開設定
 Settings → Pages → Source: Deploy from a branch → Branch: `main` / `(root)`。
+
+## ページ一覧
+- `/` トップ、`/privacy/` プライバシーポリシー、`/support/` サポート・お問い合わせ
+- `/app-ads.txt` AdMob 用（パブリッシャーIDの1行）
+
+独自ドメイン（yonnanana.com）の設定手順は `DOMAIN_SETUP.md`。

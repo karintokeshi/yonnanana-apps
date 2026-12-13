@@ -13,3 +13,4 @@ kramdown:
   input: GFM
 exclude:
   - README.md
+  - DOMAIN_SETUP.md
