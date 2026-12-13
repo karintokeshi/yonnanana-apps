@@ -17,4 +17,4 @@ Settings → Pages → Source: Deploy from a branch → Branch: `main` / `(root)
 - `/` トップ、`/privacy/` プライバシーポリシー、`/support/` サポート・お問い合わせ
 - `/app-ads.txt` AdMob 用（パブリッシャーIDの1行）
 
-独自ドメイン（yonnanana.com）の設定手順は `DOMAIN_SETUP.md`。
+公開URLは https://peta.yonnanana.com/ 。独自ドメインの設定は `DOMAIN_SETUP.md`。
