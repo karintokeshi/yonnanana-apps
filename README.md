@@ -12,3 +12,9 @@ GitHub Pages で公開する、アプリ共通のプライバシーポリシー�
 
 ## 公開設定
 Settings → Pages → Source: Deploy from a branch → Branch: `main` / `(root)`。
+
+## ページ一覧
+- `/` トップ、`/privacy/` プライバシーポリシー、`/support/` サポート・お問い合わせ
+- `/app-ads.txt` AdMob 用（パブリッシャーIDの1行）
+
+公開URLは https://peta.yonnanana.com/ 。独自ドメインの設定は `DOMAIN_SETUP.md`。
