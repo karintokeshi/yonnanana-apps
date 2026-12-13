@@ -1,7 +1,7 @@
 # peta.yonnanana.com の設定メモ
 
 yonnanana.com のトップ（ぽちっとQRが載っているページ）と yonnanana.com/app-ads.txt は Cloudflare Worker「yonnanana-home」で出しています。こちらは触りません。
-ぺたスタ・ぺたラボのページは、このリポジトリ（GitHub Pages）から **peta.yonnanana.com** で出します。費用はかかりません。
+ぺたパック・ぺたラボのページは、このリポジトリ（GitHub Pages）から **peta.yonnanana.com** で出します。費用はかかりません。
 
 ## 公開されるもの
 | URL | 中身 |
